@@ -1,5 +1,5 @@
-import type { CombinedPropertyInput } from "./calculations/combined";
-import type { StockInvestmentInput } from "./calculations/stocks";
+import type { CombinedPropertyInput } from "./calculations/combined/combined.types";
+import type { StockInvestmentInput } from "./calculations/stocks/stocks.types";
 
 export const INITIAL_STOCKS: StockInvestmentInput = {
   initialInvestment: 50_000,

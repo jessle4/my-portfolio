@@ -3,7 +3,7 @@ import { CURRENCY } from "../utils/formatters";
 import NumberField from "../components/NumberField";
 import SelectField from "../components/SelectField";
 import type { InvestmentComparisonModel } from "../pages/InvestmentComparison/hooks/useInvestmentComparison";
-import type { SurplusAllocation } from "../pages/InvestmentComparison/calculations/combined";
+import type { SurplusAllocation } from "../pages/InvestmentComparison/calculations/combined/combined.types";
 
 function isSurplusAllocation(value: string): value is SurplusAllocation {
   return value === "offset" || value === "stocks" || value === "cash";
@@ -90,7 +90,7 @@ export default function AssumptionsForm({
           />
           <NumberField
             id="projection-years"
-            label="Projection horizon"
+            label="Projection time"
             unit="years"
             min={1}
             max={50}

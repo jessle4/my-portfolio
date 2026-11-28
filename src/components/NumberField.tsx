@@ -36,7 +36,8 @@ export default function NumberField({
         min={min}
         max={max}
         step={step}
-        value={value}
+        value={value === 0 ? "" : value}
+        placeholder="0"
         aria-describedby={`${id}-help`}
         onChange={(event) => {
           const nextValue = event.currentTarget.valueAsNumber;

@@ -1,4 +1,4 @@
-import type { FairComparisonResult } from "../pages/InvestmentComparison/calculations/fairComparison";
+import type { FairComparisonResult } from "../pages/InvestmentComparison/calculations/fairComparison/fairComparison.types";
 import type { DashboardYear } from "../pages/InvestmentComparison/InvestmentComparison.types";
 
 export function toFairDashboardRows(result: FairComparisonResult): DashboardYear[] {

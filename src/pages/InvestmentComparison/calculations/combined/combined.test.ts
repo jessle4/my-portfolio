@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
 import {
   calculateCombinedPropertyProjection,
-  type CombinedPropertyInput,
 } from "./combined";
-import { calculatePropertyProjection } from "./property";
+import type { CombinedPropertyInput } from "./combined.types";
+import { calculatePropertyProjection } from "../property/property";
+
 
 const baseInput: CombinedPropertyInput = {
   purchasePrice: 100_000,

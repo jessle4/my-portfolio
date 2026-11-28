@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   calculateFairComparison,
-  type FairComparisonInput,
 } from "./fairComparison";
-import { calculateStockInvestmentProjection } from "./stocks";
+import type { FairComparisonInput } from "./fairComparison.types";
+import { calculateStockInvestmentProjection } from "../stocks/stocks";
 
 const baseInput: FairComparisonInput = {
   startingCapital: 20_000,

@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
-import { calculateFairComparison, type FairComparisonInput } from "../calculations/fairComparison";
-import type { CombinedPropertyInput } from "../calculations/combined";
-import type { StockInvestmentInput } from "../calculations/stocks";
+import { calculateFairComparison } from "../calculations/fairComparison/fairComparison";
+import type { FairComparisonInput } from "../calculations/fairComparison/fairComparison.types";
+import type { CombinedPropertyInput } from "../calculations/combined/combined.types";
+import type { StockInvestmentInput } from "../calculations/stocks/stocks.types";
 import type { ChartSeries, MonthlyAllocation } from "../InvestmentComparison.types";
 import { INITIAL_PROPERTY, INITIAL_STOCKS } from "../InvestmentComparison.defaults";
 import { toFairDashboardRows } from "../../../utils/dashboardMappers";
